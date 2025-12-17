@@ -1,0 +1,1161 @@
+2025-12-12 16:44:03 [scrapy.utils.log] INFO: Scrapy 2.13.4 started (bot: bookscraper)
+2025-12-12 16:44:03 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.0.2',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.3.0',
+ 'parsel': '1.10.0',
+ 'w3lib': '2.3.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.13.5 (main, Jun 11 2025, 15:36:57) [Clang 17.0.0 '
+           '(clang-1700.0.13.3)]',
+ 'pyOpenSSL': '25.3.0 (OpenSSL 3.5.4 30 Sep 2025)',
+ 'cryptography': '46.0.3',
+ 'Platform': 'macOS-15.0-arm64-arm-64bit-Mach-O'}
+2025-12-12 16:44:03 [scrapy.addons] INFO: Enabled addons:
+[]
+2025-12-12 16:44:03 [scrapy.extensions.telnet] INFO: Telnet Password: afebf79f8e45e265
+2025-12-12 16:44:03 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'bookscraper.extensions.SpiderSummaryLogger']
+2025-12-12 16:44:03 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'bookscraper',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'logs/scraper.log',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'bookscraper.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['bookscraper.spiders']}
+2025-12-12 16:44:03 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2025-12-12 16:44:03 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-12-12 16:44:03 [scrapy.middleware] INFO: Enabled item pipelines:
+['bookscraper.pipelines.MongoDBPipeline']
+2025-12-12 16:44:03 [scrapy.core.engine] INFO: Spider opened
+2025-12-12 16:44:03 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-12-12 16:44:03 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2025-12-12 16:44:05 [books] INFO: Scraping page: https://books.toscrape.com/
+2025-12-12 16:44:05 [books] INFO: Duplicate found: A Light in the Attic - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Tipping the Velvet - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Soumission - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Sharp Objects - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Sapiens: A Brief History of Humankind - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: The Requiem Red - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: The Dirty Little Secrets of Getting Your Dream Job - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: The Black Maria - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Starving Hearts (Triangular Trade Trilogy, #1) - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Shakespeare's Sonnets - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Set Me Free - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Scott Pilgrim's Precious Little Life (Scott Pilgrim #1) - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Rip it Up and Start Again - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991 - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Olio - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Mesaerion: The Best Science Fiction Stories 1800-1849 - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: Libertarianism for Beginners - Skipped
+2025-12-12 16:44:05 [books] INFO: Duplicate found: It's Only the Himalayas - Skipped
+2025-12-12 16:44:06 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-2.html
+2025-12-12 16:44:06 [books] INFO: Duplicate found: In Her Wake - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: How Music Works - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Chase Me (Paris Nights #2) - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Black Dust - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Birdsong: A Story in Pictures - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Aladdin and His Wonderful Lamp - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Worlds Elsewhere: Journeys Around Shakespeare’s Globe - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Wall and Piece - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: The Four Agreements: A Practical Guide to Personal Freedom - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: The Five Love Languages: How to Express Heartfelt Commitment to Your Mate - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: The Elephant Tree - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: The Bear and the Piano - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Sophie's World - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Penny Maybe - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Maude (1883-1993):She Grew Up with the country - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: In a Dark, Dark Wood - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: Behind Closed Doors - Skipped
+2025-12-12 16:44:06 [books] INFO: Duplicate found: You can't bury them all: Poems - Skipped
+2025-12-12 16:44:08 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-3.html
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Slow States of Collapse: Poems - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Reasons to Stay Alive - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Private Paris (Private #10) - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: #HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe. - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Without Borders (Wanderlove #1) - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: When We Collided - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: We Love You, Charlie Freeman - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Untitled Collection: Sabbath Poems 2014 - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Unicorn Tracks - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2) - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: This One Summer - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: Thirst - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: The Torch Is Passed: A Harding Family Story - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: The Secret of Dreadwillow Carse - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper! - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: The Past Never Ends - Skipped
+2025-12-12 16:44:08 [books] INFO: Duplicate found: The Natural History of Us (The Fine Art of Pretending #2) - Skipped
+2025-12-12 16:44:09 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-4.html
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Nameless City (The Nameless City #1) - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Murder That Never Was (Forensic Instincts #5) - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Most Perfect Thing: Inside (and Outside) a Bird's Egg - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Gutsy Girl: Escapades for Your Life of Epic Adventure - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Electric Pencil: Drawings from Inside State Hospital No. 3 - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Death of Humanity: and the Case for Life - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Art Forger - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: Soul Reader - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: Security - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: Saga, Volume 6 (Saga (Collected Editions) #6) - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: Saga, Volume 5 (Saga (Collected Editions) #5) - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: Reskilling America: Learning to Labor in the Twenty-First Century - Skipped
+2025-12-12 16:44:09 [books] INFO: Duplicate found: Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15) - Skipped
+2025-12-12 16:44:10 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-5.html
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Princess Between Worlds (Wide-Awake Princess #5) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Pop Gun War, Volume 1: Gift - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Patience - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: orange: The Complete Collection 1 (orange: The Complete Collection #1) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Online Marketing for Busy Authors: A Step-By-Step Guide - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: On a Midnight Clear - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Obsidian (Lux #1) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: My Paris Kitchen: Recipes and Stories - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Masks and Shadows - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Layered: Baking, Building, and Styling Spectacular Cakes - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners) - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: Join - Skipped
+2025-12-12 16:44:10 [books] INFO: Duplicate found: In the Country We Love: My Family Divided - Skipped
+2025-12-12 16:44:12 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-6.html
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5) - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: I am a Hero Omnibus Volume 1 - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: How to Be Miserable: 40 Strategies You Already Use - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Her Backup Boyfriend (The Sorensen Family #1) - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Giant Days, Vol. 2 (Giant Days #5-8) - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: First and First (Five Boroughs #3) - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Fifty Shades Darker (Fifty Shades #2) - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Everydata: The Misinformation Hidden in the Little Data You Consume Every Day - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Danganronpa Volume 1 - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Crown of Midnight (Throne of Glass #2) - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Codename Baboushka, Volume 1: The Conclave of Death - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Camp Midnight - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Call the Nurse: True Stories of a Country Nurse on a Scottish Isle - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Burning - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Bossypants - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Bitch Planet, Vol. 1: Extraordinary Machine (Bitch Planet (Collected Editions)) - Skipped
+2025-12-12 16:44:12 [books] INFO: Duplicate found: Avatar: The Last Airbender: Smoke and Shadow, Part 3 (Smoke and Shadow #3) - Skipped
+2025-12-12 16:44:13 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-7.html
+2025-12-12 16:44:13 [books] INFO: Duplicate found: Algorithms to Live By: The Computer Science of Human Decisions - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: A World of Flavor: Your Gluten Free Passport - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: A Piece of Sky, a Grain of Rice: A Memoir in Four Meditations - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: A Murder in Time - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: A Flight of Arrows (The Pathfinders #2) - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: A Fierce and Subtle Poison - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: A Court of Thorns and Roses (A Court of Thorns and Roses #1) - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: (Un)Qualified: How God Uses Broken People to Do Big Things - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: You Are What You Love: The Spiritual Power of Habit - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: William Shakespeare's Star Wars: Verily, A New Hope (William Shakespeare's Star Wars #4) - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: Tuesday Nights in 1980 - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: Tracing Numbers on a Train - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: Throne of Glass (Throne of Glass #1) - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: Thomas Jefferson and the Tripoli Pirates: The Forgotten War That Changed American History - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: Thirteen Reasons Why - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: The White Cat and the Monk: A Retelling of the Poem “Pangur Bán” - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: The Wedding Dress - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: The Vacationers - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: The Third Wave: An Entrepreneur’s Vision of the Future - Skipped
+2025-12-12 16:44:13 [books] INFO: Duplicate found: The Stranger - Skipped
+2025-12-12 16:44:14 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-8.html
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Shadow Hero (The Shadow Hero) - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Secret (The Secret #1) - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Regional Office Is Under Attack! - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Psychopath Test: A Journey Through the Madness Industry - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Project - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Power of Now: A Guide to Spiritual Enlightenment - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Omnivore's Dilemma: A Natural History of Four Meals - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Nerdy Nummies Cookbook: Sweet Treats for the Geek in All of Us - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Murder of Roger Ackroyd (Hercule Poirot #4) - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Mistake (Off-Campus #2) - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Matchmaker's Playbook (Wingmen Inc. #1) - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Love and Lemons Cookbook: An Apple-to-Zucchini Celebration of Impromptu Cooking - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Long Shadow of Small Ghosts: Murder and Memory in an American City - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Kite Runner - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The House by the Lake - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Glittering Court (The Glittering Court #1) - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Girl on the Train - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Genius of Birds - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Emerald Mystery - Skipped
+2025-12-12 16:44:14 [books] INFO: Duplicate found: The Cookies & Cups Cookbook: 125+ sweet & savory recipes reminding you to Always Eat Dessert First - Skipped
+2025-12-12 16:44:15 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-9.html
+2025-12-12 16:44:15 [books] INFO: Duplicate found: The Bridge to Consciousness: I'm Writing the Bridge Between Science and Our Old and New Beliefs. - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: The Artist's Way: A Spiritual Path to Higher Creativity - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: The Art of War - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: The Argonauts - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: The 10% Entrepreneur: Live Your Startup Dream Without Quitting Your Day Job - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Suddenly in Love (Lake Haven #1) - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Something More Than This - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Soft Apocalypse - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: So You've Been Publicly Shamed - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Shoe Dog: A Memoir by the Creator of NIKE - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Shobu Samurai, Project Aryoku (#3) - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Secrets and Lace (Fatal Hearts #1) - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Scarlett Epstein Hates It Here - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Romero and Juliet: A Tragic Tale of Love and Zombies - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Redeeming Love - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Poses for Artists Volume 1 - Dynamic and Sitting Poses: An Essential Reference for Figure Drawing and the Human Form - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Poems That Make Grown Women Cry - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Nightingale, Sing - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Night Sky with Exit Wounds - Skipped
+2025-12-12 16:44:15 [books] INFO: Duplicate found: Mrs. Houdini - Skipped
+2025-12-12 16:44:16 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-10.html
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Modern Romance - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Miss Peregrine’s Home for Peculiar Children (Miss Peregrine’s Peculiar Children #1) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Louisa: The Extraordinary Life of Mrs. Adams - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Little Red - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Library of Souls (Miss Peregrine’s Peculiar Children #3) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Large Print Heart of the Pride - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: I Had a Nice Time And Other Lies...: How to find love & sh*t like that - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Hollow City (Miss Peregrine’s Peculiar Children #2) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Grumbles - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Frostbite (Vampire Academy #2) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Follow You Home - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: First Steps for New Christians (Print Edition) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Finders Keepers (Bill Hodges Trilogy #2) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Fables, Vol. 1: Legends in Exile (Fables #1) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Eureka Trivia 6.0 - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Drive: The Surprising Truth About What Motivates Us - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Done Rubbed Out (Reightman & Bailey #1) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Doing It Over (Most Likely To #1) - Skipped
+2025-12-12 16:44:16 [books] INFO: Duplicate found: Deliciously Ella Every Day: Quick and Easy Recipes for Gluten-Free Snacks, Packed Lunches, and Simple Meals - Skipped
+2025-12-12 16:44:18 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-11.html
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Dark Notes - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Close to You - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Chasing Heaven: What Dying Taught Me About Living - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Big Magic: Creative Living Beyond Fear - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Becoming Wise: An Inquiry into the Mystery and Art of Living - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Beauty Restored (Riley Family Legacy Novellas #3) - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Batman: The Long Halloween (Batman) - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Batman: The Dark Knight Returns (Batman) - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Ayumi's Violin - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Anonymous - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Amy Meets the Saints and Sages - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Amid the Chaos - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Amatus - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Agnostic: A Spirited Manifesto - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Zealot: The Life and Times of Jesus of Nazareth - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: You (You #1) - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Wonder Woman: Earth One, Volume One (Wonder Woman: Earth One #1) - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Wild Swans - Skipped
+2025-12-12 16:44:18 [books] INFO: Duplicate found: Why the Right Went Wrong: Conservatism--From Goldwater to the Tea Party and Beyond - Skipped
+2025-12-12 16:44:19 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-12.html
+2025-12-12 16:44:19 [books] INFO: Duplicate found: Whole Lotta Creativity Going On: 60 Fun and Unusual Exercises to Awaken and Strengthen Your Creativity - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: What's It Like in Space?: Stories from Astronauts Who've Been There - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: We Are Robin, Vol. 1: The Vigilante Business (We Are Robin #1) - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: Walt Disney's Alice in Wonderland - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: V for Vendetta (V for Vendetta Complete) - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: Until Friday Night (The Field Party #1) - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: Unbroken: A World War II Story of Survival, Resilience, and Redemption - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: Twenty Yawns - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: Through the Woods - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: This Is Where It Ends - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Year of Magical Thinking - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Wright Brothers - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The White Queen (The Cousins' War #1) - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Wedding Pact (The O'Malleys #2) - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Time Keeper - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Testament of Mary - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Star-Touched Queen - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Songs of the Gods - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Song of Achilles - Skipped
+2025-12-12 16:44:19 [books] INFO: Duplicate found: The Rosie Project (Don Tillman #1) - Skipped
+2025-12-12 16:44:20 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-13.html
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Power of Habit: Why We Do What We Do in Life and Business - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Marriage of Opposites - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Lucifer Effect: Understanding How Good People Turn Evil - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Long Haul (Diary of a Wimpy Kid #9) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Loney - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Literature Book (Big Ideas Simply Explained) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Last Mile (Amos Decker #2) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Immortal Life of Henrietta Lacks - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Hidden Oracle (The Trials of Apollo #1) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Help Yourself Cookbook for Kids: 60 Easy Plant-Based Recipes Kids Can Make to Stay Healthy and Save the Earth - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Guilty (Will Robie #4) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The First Hostage (J.B. Collins #2) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Dovekeepers - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Darkest Lie - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Bane Chronicles (The Bane Chronicles #1-11) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The Bad-Ass Librarians of Timbuktu: And Their Race to Save the World’s Most Precious Manuscripts - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: The 14th Colony (Cotton Malone #11) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: That Darkness (Gardiner and Renner #1) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: Tastes Like Fear (DI Marnie Rome #3) - Skipped
+2025-12-12 16:44:20 [books] INFO: Duplicate found: Take Me with You - Skipped
+2025-12-12 16:44:21 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-14.html
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Swell: A Year of Waves - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Superman Vol. 1: Before Truth (Superman by Gene Luen Yang #1) - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Still Life with Bread Crumbs - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Steve Jobs - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Sorting the Beef from the Bull: The Science of Food Fraud Forensics - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Someone Like You (The Harrisons #2) - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: So Cute It Hurts!!, Vol. 6 (So Cute It Hurts!! #6) - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Shtum - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: See America: A Celebration of Our National Parks & Treasured Sites - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: salt. - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Robin War - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Red Hood/Arsenal, Vol. 1: Open for Business (Red Hood/Arsenal #1) - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Rain Fish - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Quarter Life Poetry: Poems for the Young, Broke and Hangry - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Pet Sematary - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Overload: How to Unplug, Unwind, and Unleash Yourself from the Pressure of Stress - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Once Was a Time - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Old School (Diary of a Wimpy Kid #10) - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: No Dream Is Too High: Life Lessons From a Man Who Walked on the Moon - Skipped
+2025-12-12 16:44:21 [books] INFO: Duplicate found: Naruto (3-in-1 Edition), Vol. 14: Includes Vols. 40, 41 & 42 (Naruto: Omnibus #14) - Skipped
+2025-12-12 16:44:22 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-15.html
+2025-12-12 16:44:22 [books] INFO: Duplicate found: My Name Is Lucy Barton - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: My Mrs. Brown - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: My Kind of Crazy - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Mr. Mercedes (Bill Hodges Trilogy #1) - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: More Than Music (Chasing the Dream #1) - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Made to Stick: Why Some Ideas Survive and Others Die - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Luis Paints the World - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Luckiest Girl Alive - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Lowriders to the Center of the Earth (Lowriders in Space #2) - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Love Is a Mix Tape (Music #1) - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Looking for Lovely: Collecting the Moments that Matter - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Living Leadership by Insight: A Good Leader Achieves, a Great Leader Builds Monuments - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Let It Out: A Journey Through Journaling - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Lady Midnight (The Dark Artifices #1) - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: It's All Easy: Healthy, Delicious Weeknight Meals in under 30 Minutes - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Island of Dragons (Unwanteds #7) - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: I Know What I'm Doing -- and Other Lies I Tell Myself: Dispatches from a Life Under Construction - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: I Am Pilgrim (Pilgrim #1) - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened - Skipped
+2025-12-12 16:44:22 [books] INFO: Duplicate found: Hush, Hush (Hush, Hush #1) - Skipped
+2025-12-12 16:44:23 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-16.html
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Hold Your Breath (Search and Rescue #1) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Hamilton: The Revolution - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Greek Mythic History - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: God: The Most Unpleasant Character in All Fiction - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Glory over Everything: Beyond The Kitchen House - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Feathers: Displays of Brilliant Plumage - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Far & Away: Places on the Brink of Change: Seven Continents, Twenty-Five Years - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Every Last Word - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Eligible (The Austen Project #4) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: El Deafo - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Eight Hundred Grapes - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Eaternity: More than 150 Deliciously Easy Vegan Recipes for a Long, Healthy, Satisfied, Joyful Life - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Eat Fat, Get Thin - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Don't Get Caught - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Doctor Sleep (The Shining #2) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Demigods & Magicians: Percy and Annabeth Meet the Kanes (Percy Jackson & Kane Chronicles Crossover #1-3) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Dear Mr. Knightley - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Daily Fantasy Sports - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Crazy Love: Overwhelmed by a Relentless God - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Cometh the Hour (The Clifton Chronicles #6) - Skipped
+2025-12-12 16:44:23 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-17.html
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Code Name Verity (Code Name Verity #1) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Clockwork Angel (The Infernal Devices #1) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: City of Glass (The Mortal Instruments #3) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: City of Fallen Angels (The Mortal Instruments #4) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: City of Bones (The Mortal Instruments #1) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: City of Ashes (The Mortal Instruments #2) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Cell - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Catching Jordan (Hundred Oaks) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Carry On, Warrior: Thoughts on Life Unarmed - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Carrie - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Buying In: The Secret Dialogue Between What We Buy and Who We Are - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Brain on Fire: My Month of Madness - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Batman: Europa - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Barefoot Contessa Back to Basics - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Barefoot Contessa at Home: Everyday Recipes You'll Make Over and Over Again - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Balloon Animals - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Art Ops Vol. 1 - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Aristotle and Dante Discover the Secrets of the Universe (Aristotle and Dante Discover the Secrets of the Universe #1) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Angels Walking (Angels Walking #1) - Skipped
+2025-12-12 16:44:23 [books] INFO: Duplicate found: Angels & Demons (Robert Langdon #1) - Skipped
+2025-12-12 16:44:25 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-18.html
+2025-12-12 16:44:25 [books] INFO: Duplicate found: All the Light We Cannot See - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: Adulthood Is a Myth: A "Sarah's Scribbles" Collection - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: Abstract City - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: A Time of Torment (Charlie Parker #14) - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: A Study in Scarlet (Sherlock Holmes #1) - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: A Series of Catastrophes and Miracles: A True Story of Love, Science, and Cancer - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: A People's History of the United States - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: A Man Called Ove - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: A Distant Mirror: The Calamitous 14th Century - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: A Brush of Wings (Angels Walking #3) - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: 1491: New Revelations of the Americas Before Columbus - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: The Three Searches, Meaning, and the Story - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: Searching for Meaning in Gailana - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: Rook - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: My Kitchen Year: 136 Recipes That Saved My Life - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: 13 Hours: The Inside Account of What Really Happened In Benghazi - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: Will You Won't You Want Me? - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: Tipping Point for Planet Earth: How Close Are We to the Edge? - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: The Star-Touched Queen - Skipped
+2025-12-12 16:44:25 [books] INFO: Duplicate found: The Silent Sister (Riley MacPherson #1) - Skipped
+2025-12-12 16:44:26 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-19.html
+2025-12-12 16:44:26 [books] INFO: Duplicate found: The Midnight Watch: A Novel of the Titanic and the Californian - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: The Lonely City: Adventures in the Art of Being Alone - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: The Gray Rhino: How to Recognize and Act on the Obvious Dangers We Ignore - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: The Golden Condom: And Other Essays on Love Lost and Found - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: The Epidemic (The Program 0.6) - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: The Dinner Party - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: The Diary of a Young Girl - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: The Children - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Stars Above (The Lunar Chronicles #4.5) - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Snatched: How A Drug Queen Went Undercover for the DEA and Was Kidnapped By Colombian Guerillas - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Raspberry Pi Electronics Projects for the Evil Genius - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Quench Your Own Thirst: Business Lessons Learned Over a Beer or Two - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Psycho: Sanitarium (Psycho #1.5) - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Poisonous (Max Revere Novels #3) - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: One with You (Crossfire #5) - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: No Love Allowed (Dodge Cove #1) - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Murder at the 42nd Street Library (Raymond Ambler #1) - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Most Wanted - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: Love, Lies and Spies - Skipped
+2025-12-12 16:44:26 [books] INFO: Duplicate found: How to Speak Golf: An Illustrated Guide to Links Lingo - Skipped
+2025-12-12 16:44:27 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-20.html
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Hide Away (Eve Duncan #20) - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Furiously Happy: A Funny Book About Horrible Things - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Everyday Italian: 125 Simple and Delicious Recipes - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Equal Is Unfair: America's Misguided Fight Against Income Inequality - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Eleanor & Park - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Dirty (Dive Bar #1) - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Can You Keep a Secret? (Fear Street Relaunch #4) - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Boar Island (Anna Pigeon #19) - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: A Paris Apartment - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: A la Mode: 120 Recipes in 60 Pairings: Pies, Tarts, Cakes, Crisps, and More Topped with Ice Cream, Gelato, Frozen Custard, and More - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Troublemaker: Surviving Hollywood and Scientology - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: The Widow - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: The Sleep Revolution: Transforming Your Life, One Night at a Time - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: The Improbability of Love - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: The Art of Startup Fundraising - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Take Me Home Tonight (Rock Star Romance #3) - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Sleeping Giants (Themis Files #1) - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Setting the World on Fire: The Brief, Astonishing Life of St. Catherine of Siena - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Playing with Fire - Skipped
+2025-12-12 16:44:27 [books] INFO: Duplicate found: Off the Hook (Fishing for Trouble #1) - Skipped
+2025-12-12 16:44:28 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-21.html
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Mothering Sunday - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Mother, Can You Not? - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: M Train - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Lilac Girls - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Lies and Other Acts of Love - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Lab Girl - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Keep Me Posted - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: It Didn't Start with You: How Inherited Family Trauma Shapes Who We Are and How to End the Cycle - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Grey (Fifty Shades #4) - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Exit, Pursued by a Bear - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Daredevils - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Cravings: Recipes for What You Want to Eat - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Born for This: How to Find the Work You Were Meant to Do - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Arena - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: Adultery - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: A Mother's Reckoning: Living in the Aftermath of Tragedy - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: A Gentleman's Position (Society of Gentlemen #3) - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: 11/22/63 - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: 10% Happier: How I Tamed the Voice in My Head, Reduced Stress Without Losing My Edge, and Found Self-Help That Actually Works - Skipped
+2025-12-12 16:44:28 [books] INFO: Duplicate found: 10-Day Green Smoothie Cleanse: Lose Up to 15 Pounds in 10 Days! - Skipped
+2025-12-12 16:44:29 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-22.html
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Without Shame - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Watchmen - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Unlimited Intuition Now - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Underlying Notes - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: The Shack - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: The New Brand You: Your New Image Makes the Sale for You - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: The Moosewood Cookbook: Recipes from Moosewood Restaurant, Ithaca, New York - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: The Flowers Lied - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: The Fabric of the Cosmos: Space, Time, and the Texture of Reality - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: The Book of Mormon - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: The Art and Science of Low Carbohydrate Living - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: The Alien Club - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Suzie Snowflake: One beautiful flake (a self-esteem story) - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Nap-a-Roo - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: NaNo What Now? Finding your editing process, revising your NaNoWriMo book and building a writing career through publishing and beyond - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Modern Day Fables - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: If I Gave You God's Phone Number....: Searching for Spirituality in America - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Fruits Basket, Vol. 9 (Fruits Basket #9) - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Dress Your Family in Corduroy and Denim - Skipped
+2025-12-12 16:44:29 [books] INFO: Duplicate found: Don't Forget Steven - Skipped
+2025-12-12 16:44:30 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-23.html
+2025-12-12 16:44:30 [books] INFO: Duplicate found: Chernobyl 01:23:40: The Incredible True Story of the World's Worst Nuclear Disaster - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: Art and Fear: Observations on the Perils (and Rewards) of Artmaking - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: A Shard of Ice (The Black Symphony Saga #1) - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: A Hero's Curse (The Unseen Chronicles #1) - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: 23 Degrees South: A Tropical Tale of Changing Whether... - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: Zero to One: Notes on Startups, or How to Build the Future - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: Why Not Me? - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: When Breath Becomes Air - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: The Unlikely Pilgrimage of Harold Fry (Harold Fry #1) - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: The New Drawing on the Right Side of the Brain - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: The Midnight Assassin: Panic, Scandal, and the Hunt for America's First Serial Killer - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: The Martian (The Martian #1) - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: The High Mountains of Portugal - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: The Grownup - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: The E-Myth Revisited: Why Most Small Businesses Don't Work and What to Do About It - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: South of Sunshine - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: Smarter Faster Better: The Secrets of Being Productive in Life and Business - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: Silence in the Dark (Logan Point #4) - Skipped
+2025-12-12 16:44:30 [books] INFO: Duplicate found: Shadows of the Past (Logan Point #1) - Skipped
+2025-12-12 16:44:31 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-24.html
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Roller Girl - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Rising Strong - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Proofs of God: Classical Arguments from Tertullian to Barth - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Please Kill Me: The Uncensored Oral History of Punk - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Out of Print: City Lights Spotlight No. 14 - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: My Life Next Door (My Life Next Door ) - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Miller's Valley - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Man's Search for Meaning - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Love That Boy: What Two Presidents, Eight Road Trips, and My Son Taught Me About a Parent's Expectations - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Living Forward: A Proven Plan to Stop Drifting and Get the Life You Want - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Les Fleurs du Mal - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Left Behind (Left Behind #1) - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Kill 'Em and Leave: Searching for James Brown and the American Soul - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Kierkegaard: A Christian Missionary to Christians - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: John Vassos: Industrial Design for Modern Life - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: I'll Give You the Sun - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: I Will Find You - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Hystopia: A Novel - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: Howl and Other Poems - Skipped
+2025-12-12 16:44:31 [books] INFO: Duplicate found: History of Beauty - Skipped
+2025-12-12 16:44:32 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-25.html
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Heaven is for Real: A Little Boy's Astounding Story of His Trip to Heaven and Back - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Future Shock (Future Shock #1) - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Ender's Game (The Ender Quintet #1) - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Diary of a Citizen Scientist: Chasing Tiger Beetles and Other New Ways of Engaging the World - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Death by Leisure: A Cautionary Tale - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Brilliant Beacons: A History of the American Lighthouse - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Brazen: The Courage to Find the You That's Been Hiding - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Between the World and Me - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Being Mortal: Medicine and What Matters in the End - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: A Murder Over a Girl: Justice, Gender, Junior High - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: 32 Yolks - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: "Most Blessed of the Patriarchs": Thomas Jefferson and the Empire of the Imagination - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: You Are a Badass: How to Stop Doubting Your Greatness and Start Living an Awesome Life - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Wildlife of New York: A Five-Borough Coloring Book - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: What Happened on Beale Street (Secrets of the South Mysteries #2) - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Unreasonable Hope: Finding Faith in the God Who Brings Purpose to Your Pain - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Under the Tuscan Sun - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: Toddlers Are A**holes: It's Not Your Fault - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: The Year of Living Biblically: One Man's Humble Quest to Follow the Bible as Literally as Possible - Skipped
+2025-12-12 16:44:32 [books] INFO: Duplicate found: The Whale - Skipped
+2025-12-12 16:44:33 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-26.html
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Story of Art - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Origin of Species - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Great Gatsby - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Good Girl - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Glass Castle - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Faith of Christopher Hitchens: The Restless Soul of the World's Most Notorious Atheist - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Drowning Girls - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Constant Princess (The Tudor Court #1) - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Bourne Identity (Jason Bourne #1) - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1) - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The Art Book - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: Team of Rivals: The Political Genius of Abraham Lincoln - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: Steal Like an Artist: 10 Things Nobody Told You About Being Creative - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: Sit, Stay, Love - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: Sister Dear - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: Shrunken Treasures: Literary Classics, Short, Sweet, and Silly - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: Rich Dad, Poor Dad - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: Raymie Nightingale - Skipped
+2025-12-12 16:44:33 [books] INFO: Duplicate found: Playing from the Heart - Skipped
+2025-12-12 16:44:35 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-27.html
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Nightstruck: A Novel - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Naturally Lean: 125 Nourishing Gluten-Free, Plant-Based Recipes--All Under 300 Calories - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Meternity - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Memoirs of a Geisha - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Like Never Before (Walker Family #2) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Life of Pi - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Leave This Song Behind: Teen Poetry at Its Best - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: King's Folly (The Kinsman Chronicles #1) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: John Adams - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: How to Cook Everything Vegetarian: Simple Meatless Recipes for Great Food (How to Cook Everything) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: How to Be a Domestic Goddess: Baking and the Art of Comfort Cooking - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Good in Bed (Cannie Shapiro #1) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Fruits Basket, Vol. 7 (Fruits Basket #7) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: For the Love: Fighting for Grace in a World of Impossible Standards - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Finding God in the Ruins: How God Redeems Pain - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Every Heart a Doorway (Every Heart A Doorway #1) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Delivering the Truth (Quaker Midwife Mystery #1) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Counted With the Stars (Out from Egypt #1) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Chronicles, Vol. 1 - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Blue Like Jazz: Nonreligious Thoughts on Christian Spirituality - Skipped
+2025-12-12 16:44:35 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-28.html
+2025-12-12 16:44:35 [books] INFO: Duplicate found: Benjamin Franklin: An American Life - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: At The Existentialist Café: Freedom, Being, and apricot cocktails with: Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Martin Heidegger, Edmund Husserl, Karl Jaspers, Maurice Merleau-Ponty and others - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: A Summer In Europe - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: A Short History of Nearly Everything - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: A Gathering of Shadows (Shades of Magic #2) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Sound Of Love - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Rise and Fall of the Third Reich: A History of Nazi Germany - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Perks of Being a Wallflower - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Mysterious Affair at Styles (Hercule Poirot #1) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Man Who Mistook His Wife for a Hat and Other Clinical Tales - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Makings of a Fatherless Child - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Joy of Cooking - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Invention of Wings - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Hobbit (Middle-Earth Universe) - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Great Railway Bazaar - Skipped
+2025-12-12 16:44:35 [books] INFO: Duplicate found: The Golden Compass (His Dark Materials #1) - Skipped
+2025-12-12 16:44:36 [books] INFO: Duplicate found: The God Delusion - Skipped
+2025-12-12 16:44:36 [books] INFO: Duplicate found: The Girl You Left Behind (The Girl You Left Behind #1) - Skipped
+2025-12-12 16:44:36 [books] INFO: Duplicate found: The Fellowship of the Ring (The Lord of the Rings #1) - Skipped
+2025-12-12 16:44:36 [books] INFO: Duplicate found: The Collected Poems of W.B. Yeats (The Collected Works of W.B. Yeats #1) - Skipped
+2025-12-12 16:44:37 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-29.html
+2025-12-12 16:44:37 [books] INFO: Duplicate found: The Barefoot Contessa Cookbook - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Tell the Wolves I'm Home - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Ship Leaves Harbor: Essays on Travel by a Recovering Journeyman - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Pride and Prejudice - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Musicophilia: Tales of Music and the Brain - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Mere Christianity - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Me Before You (Me Before You #1) - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: In the Woods (Dublin Murder Squad #1) - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: In Cold Blood - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: How to Stop Worrying and Start Living - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Give It Back - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Girl, Interrupted - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Fun Home: A Family Tragicomic - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Fruits Basket, Vol. 6 (Fruits Basket #6) - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Deception Point - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Death Note, Vol. 6: Give-and-Take (Death Note #6) - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Catherine the Great: Portrait of a Woman - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: Better Homes and Gardens New Cook Book - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: An Unquiet Mind: A Memoir of Moods and Madness - Skipped
+2025-12-12 16:44:37 [books] INFO: Duplicate found: A Year in Provence (Provence #1) - Skipped
+2025-12-12 16:44:39 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-30.html
+2025-12-12 16:44:39 [books] INFO: Duplicate found: World Without End (The Pillars of the Earth #2) - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: Will Grayson, Will Grayson (Will Grayson, Will Grayson) - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: Why Save the Bankers?: And Other Essays on Our Economic and Political Crisis - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: Where She Went (If I Stay #2) - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: What If?: Serious Scientific Answers to Absurd Hypothetical Questions - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: Two Summers - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: This Is Your Brain on Music: The Science of a Human Obsession - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Secret Garden - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Raven King (The Raven Cycle #4) - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Raven Boys (The Raven Cycle #1) - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Power Greens Cookbook: 140 Delicious Superfood Recipes - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Metamorphosis - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Mathews Men: Seven Brothers and the War Against Hitler's U-boats - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Little Paris Bookshop - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Hiding Place - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Grand Design - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Firm - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Fault in Our Stars - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The False Prince (The Ascendance Trilogy #1) - Skipped
+2025-12-12 16:44:39 [books] INFO: Duplicate found: The Expatriates - Skipped
+2025-12-12 16:44:40 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-31.html
+2025-12-12 16:44:40 [books] INFO: Duplicate found: The Dream Thieves (The Raven Cycle #2) - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: The Darkest Corners - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: The Crossover - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: The 5th Wave (The 5th Wave #1) - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Tell the Wind and Fire - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Tell Me Three Things - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Talking to Girls About Duran Duran: One Young Man's Quest for True Love and a Cooler Haircut - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Siddhartha - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Shiver (The Wolves of Mercy Falls #1) - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Remember Me? - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Red Dragon (Hannibal Lecter #1) - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Peak: Secrets from the New Science of Expertise - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: My Mother Was Nuts - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Mexican Today: New and Rediscovered Recipes for Contemporary Kitchens - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Maybe Something Beautiful: How Art Transformed a Neighborhood - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Lola and the Boy Next Door (Anna and the French Kiss #2) - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Logan Kade (Fallen Crest High #5.5) - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Last One Home (New Beginnings #1) - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Killing Floor (Jack Reacher #1) - Skipped
+2025-12-12 16:44:40 [books] INFO: Duplicate found: Kill the Boy Band - Skipped
+2025-12-12 16:44:41 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-32.html
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Isla and the Happily Ever After (Anna and the French Kiss #3) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: If I Stay (If I Stay #1) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: I Know Why the Caged Bird Sings (Maya Angelou's Autobiography #1) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Harry Potter and the Deathly Hallows (Harry Potter #7) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Fruits Basket, Vol. 5 (Fruits Basket #5) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Foundation (Foundation (Publication Order) #1) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Fool Me Once - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Find Her (Detective D.D. Warren #8) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Evicted: Poverty and Profit in the American City - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Drama - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Dracula the Un-Dead - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Digital Fortress - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Death Note, Vol. 5: Whiteout (Death Note #5) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Data, A Love Story: How I Gamed Online Dating to Meet My Match - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Critique of Pure Reason - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Booked - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Blue Lily, Lily Blue (The Raven Cycle #3) - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: Approval Junkie: Adventures in Caring Too Much - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: An Abundance of Katherines - Skipped
+2025-12-12 16:44:41 [books] INFO: Duplicate found: America's War for the Greater Middle East: A Military History - Skipped
+2025-12-12 16:44:42 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-33.html
+2025-12-12 16:44:42 [books] INFO: Duplicate found: Alight (The Generations Trilogy #2) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: A Girl's Guide to Moving On (New Beginnings #2) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: A Game of Thrones (A Song of Ice and Fire #1) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: A Feast for Crows (A Song of Ice and Fire #4) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: A Clash of Kings (A Song of Ice and Fire #2) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: Vogue Colors A to Z: A Fashion Coloring Book - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Shining (The Shining #1) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Pilgrim's Progress - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Perfect Play (Play by Play #1) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Passion of Dolssa - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Jazz of Physics: The Secret Link Between Music and the Structure of the Universe - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Hunger Games (The Hunger Games #1) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Hound of the Baskervilles (Sherlock Holmes #5) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Gunning of America: Business and the Making of American Gun Culture - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Geography of Bliss: One Grump's Search for the Happiest Places in the World - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Demonists (Demonist #1) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Demon Prince of Momochi House, Vol. 4 (The Demon Prince of Momochi House #4) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Bone Hunters (Lexy Vaughan & Steven Macaulay #2) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: The Beast (Black Dagger Brotherhood #14) - Skipped
+2025-12-12 16:44:42 [books] INFO: Duplicate found: Some Women - Skipped
+2025-12-12 16:44:43 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-34.html
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Shopaholic Ties the Knot (Shopaholic #3) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Paper and Fire (The Great Library #2) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Outlander (Outlander #1) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Orchestra of Exiles: The Story of Bronislaw Huberman, the Israel Philharmonic, and the One Thousand Jews He Saved from Nazi Horrors - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: No One Here Gets Out Alive - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Night Shift (Night Shift #1-20) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Needful Things - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Mockingjay (The Hunger Games #3) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Misery - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Little Women (Little Women #1) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: It - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Harry Potter and the Sorcerer's Stone (Harry Potter #1) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Harry Potter and the Prisoner of Azkaban (Harry Potter #3) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Harry Potter and the Order of the Phoenix (Harry Potter #5) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Harry Potter and the Half-Blood Prince (Harry Potter #6) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Harry Potter and the Chamber of Secrets (Harry Potter #2) - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Gone with the Wind - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: God Is Not Great: How Religion Poisons Everything - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Girl With a Pearl Earring - Skipped
+2025-12-12 16:44:43 [books] INFO: Duplicate found: Fruits Basket, Vol. 4 (Fruits Basket #4) - Skipped
+2025-12-12 16:44:45 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-35.html
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Far From True (Promise Falls Trilogy #2) - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Dark Lover (Black Dagger Brotherhood #1) - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Confessions of a Shopaholic (Shopaholic #1) - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Changing the Game (Play by Play #2) - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Candide - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Can You Keep a Secret? - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Atlas Shrugged - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Animal Farm - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: A Walk to Remember - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: A New Earth: Awakening to Your Life's Purpose - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: A History of God: The 4,000-Year Quest of Judaism, Christianity, and Islam - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: 'Salem's Lot - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Zero History (Blue Ant #3) - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Wuthering Heights - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: World War Z: An Oral History of the Zombie War - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Wild: From Lost to Found on the Pacific Crest Trail - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: Where'd You Go, Bernadette - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: When You Are Engulfed in Flames - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: We the People: The Modern-Day Figures Who Have Reshaped and Affirmed the Founding Fathers' Vision of America - Skipped
+2025-12-12 16:44:45 [books] INFO: Duplicate found: We Are All Completely Beside Ourselves - Skipped
+2025-12-12 16:44:46 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-36.html
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Walk the Edge (Thunder Road #2) - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Voyager (Outlander #3) - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Very Good Lives: The Fringe Benefits of Failure and the Importance of Imagination - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Vegan Vegetarian Omnivore: Dinner for Everyone at the Table - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Unstuffed: Decluttering Your Home, Mind, and Soul - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Under the Banner of Heaven: A Story of Violent Faith - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Two Boys Kissing - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Twilight (Twilight #1) - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Twenties Girl - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Trespassing Across America: One Man's Epic, Never-Done-Before (and Sort of Illegal) Hike Across the Heartland - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Three-Martini Lunch - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: Thinking, Fast and Slow - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: The Wild Robot - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: The Wicked + The Divine, Vol. 3: Commercial Suicide (The Wicked + The Divine) - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: The Undomestic Goddess - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: The Travelers - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: The Tipping Point: How Little Things Can Make a Big Difference - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: The Thing About Jellyfish - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: The Stand - Skipped
+2025-12-12 16:44:46 [books] INFO: Duplicate found: The Smitten Kitchen Cookbook - Skipped
+2025-12-12 16:44:47 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-37.html
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Silkworm (Cormoran Strike #2) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Sandman, Vol. 3: Dream Country (The Sandman (volumes) #3) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Rose & the Dagger (The Wrath and the Dawn #2) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Rise of Theodore Roosevelt (Theodore Roosevelt #1) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Restaurant at the End of the Universe (Hitchhiker's Guide to the Galaxy #2) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Rest Is Noise: Listening to the Twentieth Century - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Red Tent - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Purpose Driven Life: What on Earth Am I Here for? - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Purest Hook (Second Circle Tattoos #3) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Picture of Dorian Gray - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Paris Wife - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Obsession - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Nightingale - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The New Guy (and Other Senior Year Distractions) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Nanny Diaries (Nanny #1) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Name of God is Mercy - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Maze Runner (The Maze Runner #1) - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Lover's Dictionary - Skipped
+2025-12-12 16:44:47 [books] INFO: Duplicate found: The Lonely Ones - Skipped
+2025-12-12 16:44:49 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-38.html
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Last Painting of Sara de Vos - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Land of 10,000 Madonnas - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Infinities - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Husband's Secret - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1) - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Guns of August - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Guernsey Literary and Potato Peel Pie Society - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Goldfinch - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Giver (The Giver Quartet #1) - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Girl with All the Gifts - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Girl Who Played with Fire (Millennium Trilogy #2) - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Girl Who Kicked the Hornet's Nest (Millennium Trilogy #3) - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Exiled - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The End of Faith: Religion, Terror, and the Future of Reason - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Elegant Universe: Superstrings, Hidden Dimensions, and the Quest for the Ultimate Theory - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Disappearing Spoon: And Other True Tales of Madness, Love, and the History of the World from the Periodic Table of the Elements - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Devil Wears Prada (The Devil Wears Prada #1) - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Demon-Haunted World: Science as a Candle in the Dark - Skipped
+2025-12-12 16:44:49 [books] INFO: Duplicate found: The Day the Crayons Came Home (Crayons) - Skipped
+2025-12-12 16:44:50 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-39.html
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Da Vinci Code (Robert Langdon #2) - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Cuckoo's Calling (Cormoran Strike #1) - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition]) - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Complete Poems - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Catcher in the Rye - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Cat in the Hat (Beginner Books B-1) - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Case for Christ (Cases for Christianity) - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Book Thief - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Book of Basketball: The NBA According to The Sports Guy - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Blind Side: Evolution of a Game - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Autobiography of Malcolm X - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Art of Simple Food: Notes, Lessons, and Recipes from a Delicious Revolution - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: The Art of Fielding - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: Stiff: The Curious Lives of Human Cadavers - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: Spilled Milk: Based on a True Story - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: Something Borrowed (Darcy & Rachel #1) - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: Something Blue (Darcy & Rachel #2) - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: Soldier (Talon #3) - Skipped
+2025-12-12 16:44:50 [books] INFO: Duplicate found: Shopaholic & Baby (Shopaholic #5) - Skipped
+2025-12-12 16:44:51 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-40.html
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Seven Days in the Art World - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Seven Brief Lessons on Physics - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Scarlet (The Lunar Chronicles #2) - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Sarah's Key - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Saga, Volume 3 (Saga (Collected Editions) #3) - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Running with Scissors - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Rogue Lawyer (Rogue Lawyer #1) - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Rise of the Rocket Girls: The Women Who Propelled Us, from Missiles to the Moon to Mars - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Rework - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Reservations for Two - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Red: The True Story of Red Riding Hood - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Ready Player One - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Quiet: The Power of Introverts in a World That Can't Stop Talking - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Prodigy: The Graphic Novel (Legend: The Graphic Novel #2) - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Persepolis: The Story of a Childhood (Persepolis #1-2) - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Packing for Mars: The Curious Science of Life in the Void - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Outliers: The Story of Success - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Original Fake - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: Orange Is the New Black - Skipped
+2025-12-12 16:44:51 [books] INFO: Duplicate found: One for the Money (Stephanie Plum #1) - Skipped
+2025-12-12 16:44:52 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-41.html
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Notes from a Small Island (Notes From a Small Island #1) - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Night (The Night Trilogy #1) - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Neither Here nor There: Travels in Europe - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Naked - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Morning Star (Red Rising #3) - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Miracles from Heaven: A Little Girl, Her Journey to Heaven, and Her Amazing Story of Healing - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Midnight Riot (Peter Grant/ Rivers of London - books #1) - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Me Talk Pretty One Day - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Manuscript Found in Accra - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Lust & Wonder - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Lila (Gilead #3) - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Life, the Universe and Everything (Hitchhiker's Guide to the Galaxy #3) - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Life Without a Recipe - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Life After Life - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Letter to a Christian Nation - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Let's Pretend This Never Happened: A Mostly True Memoir - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Legend (Legend #1) - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Lean In: Women, Work, and the Will to Lead - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Lamb: The Gospel According to Biff, Christ's Childhood Pal - Skipped
+2025-12-12 16:44:52 [books] INFO: Duplicate found: Lady Renegades (Rebel Belle #3) - Skipped
+2025-12-12 16:44:54 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-42.html
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Jurassic Park (Jurassic Park #1) - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: It's Never Too Late to Begin Again: Discovering Creativity and Meaning at Midlife and Beyond - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Is Everyone Hanging Out Without Me? (And Other Concerns) - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Into the Wild - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Inferno (Robert Langdon #4) - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: In the Garden of Beasts: Love, Terror, and an American Family in Hitler's Berlin - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: If I Run (If I Run #1) - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: I've Got Your Number - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: I Am Malala: The Girl Who Stood Up for Education and Was Shot by the Taliban - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Hungry Girl Clean & Hungry: Easy All-Natural Recipes for Healthy Eating in the Real World - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: House of Lost Worlds: Dinosaurs, Dynasties, and the Story of Life on Earth - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: House of Leaves - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Horrible Bear! - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Holidays on Ice - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Heir to the Sky - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Green Eggs and Ham (Beginner Books B-16) - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Grayson, Vol 3: Nemesis (Grayson #3) - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Gratitude - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Gone Girl - Skipped
+2025-12-12 16:44:54 [books] INFO: Duplicate found: Golden (Heart of Dread #3) - Skipped
+2025-12-12 16:44:55 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-43.html
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Girl in the Blue Coat - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Fruits Basket, Vol. 3 (Fruits Basket #3) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Friday Night Lights: A Town, a Team, and a Dream - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Fire Bound (Sea Haven/Sisters of the Heart #5) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Fifty Shades Freed (Fifty Shades #3) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Fellside - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Extreme Prey (Lucas Davenport #26) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Eragon (The Inheritance Cycle #1) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Eclipse (Twilight #3) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Dune (Dune #1) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Dracula - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Do Androids Dream of Electric Sheep? (Blade Runner #1) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Disrupted: My Misadventure in the Start-Up Bubble - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Dead Wake: The Last Crossing of the Lusitania - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: David and Goliath: Underdogs, Misfits, and the Art of Battling Giants - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Darkfever (Fever #1) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Dark Places - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Crazy Rich Asians (Crazy Rich Asians #1) - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Counting Thyme - Skipped
+2025-12-12 16:44:55 [books] INFO: Duplicate found: Cosmos - Skipped
+2025-12-12 16:44:56 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-44.html
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Civilization and Its Discontents - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Cinder (The Lunar Chronicles #1) - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Catastrophic Happiness: Finding Joy in Childhood's Messy Years - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Career of Evil (Cormoran Strike #3) - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Breaking Dawn (Twilight #4) - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Brave Enough - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Boy Meets Boy - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Born to Run: A Hidden Tribe, Superathletes, and the Greatest Race the World Has Never Seen - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Blink: The Power of Thinking Without Thinking - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Black Flags: The Rise of ISIS - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Black Butler, Vol. 1 (Black Butler #1) - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Big Little Lies - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Between Shades of Gray - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Best of My Love (Fool's Gold #20) - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Beowulf - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Beautiful Creatures (Caster Chronicles #1) - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Awkward - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Ash - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Are We There Yet? - Skipped
+2025-12-12 16:44:56 [books] INFO: Duplicate found: Are We Smart Enough to Know How Smart Animals Are? - Skipped
+2025-12-12 16:44:57 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-45.html
+2025-12-12 16:44:58 [books] INFO: Duplicate found: Annie on My Mind - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: And Then There Were None - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: A Walk in the Woods: Rediscovering America on the Appalachian Trail - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: A Visit from the Goon Squad - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: A Storm of Swords (A Song of Ice and Fire #3) - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: A Heartbreaking Work of Staggering Genius - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: 8 Keys to Mental Health Through Exercise - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: #GIRLBOSS - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: The Suffragettes (Little Black Classics, #96) - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: The Sense of an Ending - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: The Sandman, Vol. 2: The Doll's House (The Sandman (volumes) #2) - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: The Course of Love - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: Sugar Rush (Offensive Line #2) - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: Saga, Volume 2 (Saga (Collected Editions) #2) - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: Run, Spot, Run: The Ethics of Keeping Pets - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: New Moon (Twilight #2) - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: Life - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: Kindle Paperwhite User's Guide - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: H is for Hawk - Skipped
+2025-12-12 16:44:58 [books] INFO: Duplicate found: Girl Online On Tour (Girl Online #2) - Skipped
+2025-12-12 16:44:59 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-46.html
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Fruits Basket, Vol. 2 (Fruits Basket #2) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Diary of a Minecraft Zombie Book 1: A Scare of a Dare (An Unofficial Minecraft Book) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Y: The Last Man, Vol. 1: Unmanned (Y: The Last Man #1) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: While You Were Mine - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Where Lightning Strikes (Bleeding Stars #3) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: When I'm Gone - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Ways of Seeing - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Vampire Knight, Vol. 1 (Vampire Knight #1) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Vampire Girl (Vampire Girl #1) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Twenty Love Poems and a Song of Despair - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Travels with Charley: In Search of America - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: Three Wishes (River of Time: California #1) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: This One Moment (Pushing Limits #1) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: The Zombie Room - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: The Wicked + The Divine, Vol. 1: The Faust Act (The Wicked + The Divine) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: The Tumor - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: The Story of Hong Gildong - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: The Silent Wife - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: The Silent Twin (Detective Jennifer Knight #3) - Skipped
+2025-12-12 16:44:59 [books] INFO: Duplicate found: The Selfish Gene - Skipped
+2025-12-12 16:45:00 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-47.html
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Secret Healer - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Sandman, Vol. 1: Preludes and Nocturnes (The Sandman (volumes) #1) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Republic - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Odyssey - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Nicomachean Ethics - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Name of the Wind (The Kingkiller Chronicle #1) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Mirror & the Maze (The Wrath and the Dawn #1.5) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Little Prince - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Light of the Fireflies - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Last Girl (The Dominion Trilogy #1) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Iliad - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Hook Up (Game On #1) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Haters - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Girl You Lost - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Girl In The Ice (DCI Erika Foster #1) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The End of the Jesus Era (An Investigation #1) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Edge of Reason (Bridget Jones #2) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Complete Maus (Maus #1-2) - Skipped
+2025-12-12 16:45:00 [books] INFO: Duplicate found: The Communist Manifesto - Skipped
+2025-12-12 16:45:01 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-48.html
+2025-12-12 16:45:01 [books] INFO: Duplicate found: The Bhagavad Gita - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: The Bette Davis Club - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: The Art of Not Breathing - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Taking Shots (Assassins #1) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Starlark - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Skip Beat!, Vol. 01 (Skip Beat! #1) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Sister Sable (The Mad Queen #1) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Shatter Me (Shatter Me #1) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Shameless - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Shadow Rites (Jane Yellowrock #10) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Settling the Score (The Summer Games #1) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Sense and Sensibility - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Saga, Volume 1 (Saga (Collected Editions) #1) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Rhythm, Chord & Malykhin - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Rat Queens, Vol. 1: Sass & Sorcery (Rat Queens (Collected Editions) #1-5) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Paradise Lost (Paradise #1) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Paper Girls, Vol. 1 (Paper Girls #1-5) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Ouran High School Host Club, Vol. 1 (Ouran High School Host Club #1) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: Origins (Alphas 0.5) - Skipped
+2025-12-12 16:45:01 [books] INFO: Duplicate found: One Second (Seven #7) - Skipped
+2025-12-12 16:45:02 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-49.html
+2025-12-12 16:45:02 [books] INFO: Duplicate found: On the Road (Duluoz Legend) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Old Records Never Die: One Man's Quest for His Vinyl and His Past - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Off Sides (Off #1) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Of Mice and Men - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Myriad (Prentor #1) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: My Perfect Mistake (Over the Top #1) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Ms. Marvel, Vol. 1: No Normal (Ms. Marvel (2014-2015) #1) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Meditations - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Matilda - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Lost Among the Living - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Lord of the Flies - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Listen to Me (Fusion #1) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Kitchens of the Great Midwest - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Jane Eyre - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Imperfect Harmony - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Icing (Aces Hockey #2) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Hawkeye, Vol. 1: My Life as a Weapon (Hawkeye #1) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Having the Barbarian's Baby (Ice Planet Barbarians #7.5) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Giant Days, Vol. 1 (Giant Days #1-4) - Skipped
+2025-12-12 16:45:02 [books] INFO: Duplicate found: Fruits Basket, Vol. 1 (Fruits Basket #1) - Skipped
+2025-12-12 16:45:03 [scrapy.extensions.logstats] INFO: Crawled 50 pages (at 50 pages/min), scraped 980 items (at 980 items/min)
+2025-12-12 16:45:04 [books] INFO: Scraping page: https://books.toscrape.com/catalogue/page-50.html
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Frankenstein - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Forever Rockers (The Rocker #12) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Fighting Fate (Fighting #6) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Emma - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Eat, Pray, Love - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Deep Under (Walker Security #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Choosing Our Religion: The Spiritual Lives of America's Nones - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Charlie and the Chocolate Factory (Charlie Bucket #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Charity's Cross (Charles Towne Belles #4) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Bright Lines - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Bridget Jones's Diary (Bridget Jones #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Bounty (Colorado Mountain #7) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Blood Defense (Samantha Brinkman #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Bleach, Vol. 1: Strawberry and the Soul Reapers (Bleach #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Beyond Good and Evil - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Alice in Wonderland (Alice's Adventures in Wonderland #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: Ajin: Demi-Human, Volume 1 (Ajin: Demi-Human #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: A Spy's Devotion (The Regency Spies of London #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: 1st to Die (Women's Murder Club #1) - Skipped
+2025-12-12 16:45:04 [books] INFO: Duplicate found: 1,000 Places to See Before You Die - Skipped
+2025-12-12 16:45:04 [scrapy.core.engine] INFO: Closing spider (finished)
+2025-12-12 16:45:04 [root] WARNING: 
+--- SCRAPY SUMMARY LOG ---
+Spider: books
+Total Pages Crawled: 51
+Total Items Scraped: 1000
+Duplicates Skipped: 0
+Warnings: 0
+Errors: 0
+---------------------------
+
+2025-12-12 16:45:04 [books] WARNING: 
+--- SCRAPY SUMMARY LOG ---
+Spider: books
+Total Pages Crawled: 51
+Total Items Scraped: 1000
+Duplicates Skipped: 0
+Warnings: 0
+Errors: 0
+---------------------------
+
+2025-12-12 16:45:04 [scrapy.extensions.feedexport] INFO: Stored csv feed (1000 items) in: books.csv
+2025-12-12 16:45:04 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 15159,
+ 'downloader/request_count': 51,
+ 'downloader/request_method_count/GET': 51,
+ 'downloader/response_bytes': 2556339,
+ 'downloader/response_count': 51,
+ 'downloader/response_status_count/200': 50,
+ 'downloader/response_status_count/404': 1,
+ 'elapsed_time_seconds': 60.663337,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 12, 12, 11, 15, 4, 203306, tzinfo=datetime.timezone.utc),
+ 'item_scraped_count': 1000,
+ 'items_per_minute': 1000.0,
+ 'log_count/INFO': 1062,
+ 'log_count/WARNING': 2,
+ 'memusage/max': 91701248,
+ 'memusage/startup': 76808192,
+ 'request_depth_max': 49,
+ 'response_received_count': 51,
+ 'responses_per_minute': 51.0,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/404': 1,
+ 'scheduler/dequeued': 50,
+ 'scheduler/dequeued/memory': 50,
+ 'scheduler/enqueued': 50,
+ 'scheduler/enqueued/memory': 50,
+ 'start_time': datetime.datetime(2025, 12, 12, 11, 14, 3, 539969, tzinfo=datetime.timezone.utc)}
+2025-12-12 16:45:04 [scrapy.core.engine] INFO: Spider closed (finished)
